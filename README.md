@@ -1,6 +1,6 @@
 # Meu-primeiro-site
 A plataforma será um sistema web completo que oferece às ONGs uma presença digital profissional e funcional.
-
+O sistema deve contemplar diferentes tipos de usuários e funcionalidades específicas para cada perfil.
 
 <!DOCTYPE html>
 <html lang="pt-BR">
